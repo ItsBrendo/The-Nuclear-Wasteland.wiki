@@ -20,4 +20,4 @@
 
 * No changes made..
 
-Thanks for playing the pack and I hope you are enjoying it so far!
+Thanks for playing the modpack! You can track future changes here: https://github.com/ItsBrendo/the-nuclear-wasteland/projects/1
