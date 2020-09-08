@@ -5,6 +5,7 @@
 
 ### CHANGES MADE
 
+* There is now a Wiki for your guidance.. https://github.com/ItsBrendo/the-nuclear-wasteland/wiki/Guide-for-the-Wasteland
 * Radiation has been added to slime islands and slime blocks / balls.
 * Hazmat Suits have been nerfed.. New values are 0.01 rad prevention, 1 armour bar per armour piece. Press R on the hazmat suit piece to see the recipe.
 * The first quest now gives you a Radiation Badge instead of a Useless Bush
