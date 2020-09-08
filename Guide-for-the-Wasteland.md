@@ -13,7 +13,17 @@ So you've built yourself a base, got some basic tools and now you think you're r
 
 ### EXPLORING AND WHAT TO LOOR FOR
 
-While exploring, you're going to also want to look out for some basic things such as **Sheep** and **Villages**, The sheep are great for well.. wool for beds and villages may contain a blacksmith or an Immersive Engineering House.
+While exploring, you're going to also want to look out for some basic things such as **Sheep** and **Villages**, The sheep are great for well.. wool for beds and villages may contain a blacksmith or an Immersive Engineering House. If you happen to come across the Immersive Engineering house, I suggest you grab the **Hammer** just above the door as you will need it for Basic Machines. While walking around, you should also be breaking some of the **Desert Grass** and **Dead Grass**. **Sugarcane** and other various seeds come from them, so they're quite useful.
+
+### ENTERING THE NETHER
+
+So you've got quite a lot a materials by now, You're next step will be to enter the nether, Scary, I know.. It's all good though! Before you do, you're going to want to make a basic set of armour. Iron should be enough, as well as Iron Sword.. Head in and take out the **Blazes** or **Foxhounds** so you can get yourself some blaze powder. Get yourself at least 10 blaze powder and also some netherrack and then head back to the wasteland.. IF you haven't already gather some clay, you'll probably want to get about 4-5 stacks worth, It's needed a bunch early game.
+
+### BASIC MACHINERY AND POWER
+
+So you've got just about everything required to make your first machine and multi-blocks, as well as a basic windmill from Immersive Engineering! You're going to want to make **27x Coke Bricks** and **27x Blast Bricks**, Form each stack into a 3x3x3 and then right click it with the hammer you got earlier.
+
+To be continued...
 
 ### RADIATION PREVENTION
 
