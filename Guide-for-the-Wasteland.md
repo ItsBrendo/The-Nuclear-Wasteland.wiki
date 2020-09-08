@@ -9,9 +9,13 @@ First of all, You're going to find your self in a wasteland. Full of radiation, 
 ### MINING AND WHAT TO LOOK FOR
 
 So you've built yourself a base, got some basic tools and now you think you're ready to venture deep into the caves? Alright. Grab some torches, A lot of them and make sure to use the **Waypoint Manager** to make a Waypoint at your base. When you venture down the new caves for the first time, You're going to notice a few things.. The caves are HUGE and very different from vanilla caves, It's much easier to get lost in these caves. There is also a LOT more ore available for you to mine. Now, don't be in a hurry to venture down to the very bottom in a hurry. You're going to want to focus on getting **Iron**
-, **Lead** & **Coal**. After you have a LOT of those materials, head back up to the surface. Find some cows and start a small cow farm.
+, **Lead**, **Osmium** & **Coal**. After you have a LOT of those materials, head back up to the surface. Find some cows and start a small cow farm.
+
+### EXPLORING AND WHAT TO LOOR FOR
+
+While exploring, you're going to also want to look out for some basic things such as **Sheep** and **Villages**, The sheep are great for well.. wool for beds and villages may contain a blacksmith or an Immersive Engineering House.
 
 ### RADIATION PREVENTION
 
-Coming soon..
+Coming soon...
 
