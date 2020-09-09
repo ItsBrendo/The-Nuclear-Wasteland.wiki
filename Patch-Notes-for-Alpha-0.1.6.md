@@ -1,6 +1,5 @@
 ### MODS ADDED
 
-* JETIF (Just Enough Throwing In Fluids)
 * In Control!
 * FX Control
 * Just Enough Petroleum
