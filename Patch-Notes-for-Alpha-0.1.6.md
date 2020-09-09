@@ -19,7 +19,7 @@
 * Reduced the speed, damage & health of Rats.
 * All hostile monsters now have reduced spawn rates.
 * Reduced the amount of surface caves that appeared.
-* Removed Storage Bus from AE2.
+* Disabled Storage Bus from AE2.
 
 ### BUGS FIXED
 
