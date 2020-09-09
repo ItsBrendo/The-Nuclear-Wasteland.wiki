@@ -10,6 +10,7 @@
 * Immersive Petroleum
 * Ruins (Structure Spawning)
 * Chunk Animator
+* MPUtils
 
 ### CHANGES MADE
 
