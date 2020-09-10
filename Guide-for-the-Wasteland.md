@@ -17,13 +17,11 @@ While exploring, you're going to also want to look out for some basic things suc
 
 ### ENTERING THE NETHER
 
-So you've got quite a lot a materials by now, You're next step will be to enter the nether, Scary, I know.. It's all good though! Before you do, you're going to want to make a basic set of armour. Iron should be enough, as well as Iron Sword.. Head in and take out the **Blazes** or **Foxhounds** so you can get yourself some blaze powder. Get yourself at least 10 blaze powder and also some netherrack and then head back to the wasteland.. IF you haven't already gather some clay, you'll probably want to get about 4-5 stacks worth, It's needed a bunch early game.
+So you've got quite a lot a materials by now, You're next step will be to enter the nether, Scary, I know.. It's all good though! Before you do, you're going to want to make a basic set of armour. Iron should be enough, as well as Iron Sword.. Head in and take out the **Blazes** or **[Foxhounds](https://ftb.gamepedia.com/Foxhound)** so you can get yourself some blaze powder. Get yourself at least 10 blaze powder and also some netherrack and then head back to the wasteland.. IF you haven't already gather some clay, you'll probably want to get about 4-5 stacks worth, It's needed a bunch early game.
 
 ### BASIC MACHINERY AND POWER
 
-So you've got just about everything required to make your first machine and multi-blocks, as well as a basic windmill from Immersive Engineering! You're going to want to make **27x Coke Bricks** and **27x Blast Bricks**, Form each stack into a 3x3x3 and then right click it with the hammer you got earlier.
-
-To be continued...
+So you've got just about everything required to make your first machine and multi-blocks, as well as a basic windmill from Immersive Engineering! You're going to want to make **27x Coke Bricks** and **27x Blast Bricks**, Form each stack into a 3x3x3 and then right click it with the hammer you got earlier. The multi-block you created with the Coke Bricks is called a **[Coke Oven](https://ftb.gamepedia.com/Coke_Oven_(Immersive_Engineering))** and the one with the Blast Bricks is called a **[Blast Furnace](https://ftb.gamepedia.com/Crude_Blast_Furnace)**. The Coke Oven generates Coal Coke and Creosote Oil, The Blast Furnace makes **Steel** using the Coal Coke and Iron Ingots, as well as **Slag** as a byproduct.
 
 ### RADIATION PREVENTION
 
