@@ -23,6 +23,8 @@ So you've got quite a lot a materials by now, You're next step will be to enter 
 
 So you've got just about everything required to make your first machine and multi-blocks, as well as a basic windmill from Immersive Engineering! You're going to want to make **27x Coke Bricks** and **27x Blast Bricks**, Form each stack into a 3x3x3 and then right click it with the hammer you got earlier. The multi-block you created with the Coke Bricks is called a **[Coke Oven](https://ftb.gamepedia.com/Coke_Oven_(Immersive_Engineering))** and the one with the Blast Bricks is called a **[Blast Furnace](https://ftb.gamepedia.com/Crude_Blast_Furnace)**. The Coke Oven generates Coal Coke and Creosote Oil, The Blast Furnace makes **Steel** using the Coal Coke and Iron Ingots, as well as **Slag** as a byproduct. Now that you have some basic multi-blocks setup, we can move towards power and your first mekanism machine! You're going to want to craft enough **[Treated Wood](https://ftb.gamepedia.com/Treated_Wood_Planks)** for a IE **[Windmill](https://ftb.gamepedia.com/Windmill_(Immersive_Engineering))**. While you're getting enough Creosote Oil for the Wood, Go get started on making a **[Kinetic Dynamo](https://ftb.gamepedia.com/Kinetic_Dynamo)**, **LV Wire Coil's** & **LV Wire Connector's**.
 
+To be continued..
+
 ### RADIATION PREVENTION
 
 Coming soon...
