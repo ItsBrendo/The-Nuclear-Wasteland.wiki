@@ -1,1 +1,1 @@
-Need help? Get some here: https://www.twitch.tv/itsbrendo - https://twitter.com/BrendoOnTwitch - https://discord.gg/9T5zYy2
+Need help? Get some here: https://discord.gg/9T5zYy2 - https://twitter.com/BrendoOnTwitch - https://www.twitch.tv/itsbrendo 
