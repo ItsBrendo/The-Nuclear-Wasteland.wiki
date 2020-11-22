@@ -30,4 +30,3 @@
 * No changes made..
 
 Thanks for playing the modpack! You can track future changes here: https://github.com/ItsBrendo/the-nuclear-wasteland/projects/1
-Please follow our socials: https://www.twitch.tv/itsbrendo - https://twitter.com/BrendoOnTwitch - https://discord.gg/9T5zYy2
