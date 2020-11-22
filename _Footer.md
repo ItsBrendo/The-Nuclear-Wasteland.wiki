@@ -1,1 +1,1 @@
-Need even more help or want to hang out with other players? Join our discord: https://discord.gg/9T5zYy2
+Need help? Get some here: https://www.twitch.tv/itsbrendo - https://twitter.com/BrendoOnTwitch - https://discord.gg/9T5zYy2
