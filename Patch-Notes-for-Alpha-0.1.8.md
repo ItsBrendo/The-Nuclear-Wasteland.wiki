@@ -13,6 +13,7 @@
 * (and all related mods...)
 * **BuildCraft** - BuildCraft became useless sadly, therefore being removed, you can use cables and pipes from Mekanism.
 * **ScalingGUIs** - The menu is the only thing that is set to a scale and that is done via FancyMenu now. Set at Large (3).
+* **Chunk Animator** - This mod was causing a lot of client side lag. FPS was doubled on my Test Server and Client thanks to this.
 
 ### CHANGES MADE
 
