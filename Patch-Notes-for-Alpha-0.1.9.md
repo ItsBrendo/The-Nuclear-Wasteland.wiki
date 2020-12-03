@@ -12,11 +12,17 @@
 
 * **Ex Nihilo** - Adds yet another way to gather ores from sifting blocks.. also an easy way to gather sand! (Pst.. I'm sorry!)
 
+* **Vending** - Added vending machines, very awesome for servers!!!111
+
+* **AgriCraft** - Cool seeds, very epic. Mix and match your seeds.
+
 * **FTB Utilities** - Adds teams and chunk claiming!
 
 ### MODS REMOVED
 
 * **Advanced Sleeping** - It was a bit crazy come night time and caused lag on servers so we've decided to remove it..
+
+* **InControl** - This is a temporary change! It will be back in 0.2!
 
 * **Useless Dependencies** - yucky..
 
@@ -32,10 +38,11 @@
 
 * Sand is now gatherable from the beginning of a new world..
 * Added Mekanisim Generators which fixes a few multi-block structures..
+* All monsters & animals now spawn naturally.. this will be different in 0.2
 * Small other fixes..
 
 ### SERVER CHANGES
 
-* No major changes made..
+* Performance improvements and smaller download size..
 
 Thanks for playing the modpack! You can track future changes here: https://github.com/ItsBrendo/the-nuclear-wasteland/projects/1
