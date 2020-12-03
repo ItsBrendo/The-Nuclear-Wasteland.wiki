@@ -12,6 +12,8 @@
 
 * **Ex Nihilo** - Adds yet another way to gather ores from sifting blocks.. also an easy way to gather sand! (Pst.. I'm sorry!)
 
+* **FTB Utilities** - Adds teams and chunk claiming!
+
 ### MODS REMOVED
 
 * **Advanced Sleeping** - It was a bit crazy come night time and caused lag on servers so we've decided to remove it..
@@ -21,6 +23,8 @@
 ### CHANGES MADE
 
 * Changed the default configuration of Morpheus to require 33% of players instead of 50%..
+
+* Added about 100 quests (no rewards at the moment)
 
 * Changed a few recipes in a few mods.. Mainly Ex Nihilo..
 
