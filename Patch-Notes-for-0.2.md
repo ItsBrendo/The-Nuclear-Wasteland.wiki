@@ -2,6 +2,7 @@
 
 * **ItemCollectors** - Adds 2 Item Collectors, One Basic, One Advanced. The advanced one adds filtering.
 * **Ex Compressum** - Enables the ability to make Compressed items sieve-able and adds Compressed tools to Ex Nihilo.
+* **StoneSwordedSkeletons** - Fuck skeletons with bows.. that shits got aimbot.. Gives skeletons swords not bows..
 
 ### MODS REMOVED
 
@@ -19,6 +20,7 @@
 
 * Creepers, Skeletons, Witches and Enderman were not spawning, That is now temporarily fixed. It will be gated off with quests in a further update.
 * Death notes will no longer fill your inventory upon death as they have been disabled.
+* Infernal Mobs will no longer drop untextured items.
 
 ### SERVER CHANGES
 
