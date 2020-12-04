@@ -24,6 +24,6 @@
 
 ### SERVER CHANGES
 
-* No changes since 0.1.9
+* Included library files for Forge as they were not in 0.1.9.. Sorry!
 
 Thanks for playing the modpack! You can track future changes here: https://github.com/ItsBrendo/the-nuclear-wasteland/projects/1
