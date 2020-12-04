@@ -14,7 +14,7 @@
 * mobstages.cfg: All mobs now spawn in all worlds and dimensions. Temporary change.
 * infernalmobs.cfg: Increased the odds of a mob spawning with effects, Increased and modified the loot tables for each tier. Removed the ability for certain mobs to gain effects such as Thaumcraft Portals and other non-mobs.
 * rats.cfg: Increased spawn rate of rats, Iron Golems will no longer kill wild rats, Wild rats no longer despawn but have a spawn cap, Cheese now takes 1 minute to make in a cauldron.
-* gravestone.cfg: Removed death notes, A friendly ghost now spawns near you grave when you die and will defend you.
+* gravestone.cfg: Removed death notes.
 
 ### BUGS FIXED
 
