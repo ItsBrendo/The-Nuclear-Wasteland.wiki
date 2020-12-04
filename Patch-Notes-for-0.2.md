@@ -10,11 +10,11 @@
 
 ### CHANGES MADE
 
-* theoneprobe: Changed the default config to only display content in chests while sneaking and the default location of TOP to the Top Left
-* mobstages: All mobs now spawn in all worlds and dimensions. Temporary change.
-* infernalmobs: Increased the odds of a mob spawning with effects, Increased and modified the loot tables for each tier. Removed the ability for certain mobs to gain effects such as Thaumcraft Portals and other non-mobs.
-* rats: Increased spawn rate of rats, Iron Golems will no longer kill wild rats, Wild rats no longer despawn but have a spawn cap, Cheese now takes 1 minute to make in a cauldron.
-* gravestone: Removed death notes.
+* theoneprobe.cfg: Changed the default config to only display content in chests while sneaking and the default location of TOP to the Top Left
+* mobstages.cfg: All mobs now spawn in all worlds and dimensions. Temporary change.
+* infernalmobs.cfg: Increased the odds of a mob spawning with effects, Increased and modified the loot tables for each tier. Removed the ability for certain mobs to gain effects such as Thaumcraft Portals and other non-mobs.
+* rats.cfg: Increased spawn rate of rats, Iron Golems will no longer kill wild rats, Wild rats no longer despawn but have a spawn cap, Cheese now takes 1 minute to make in a cauldron.
+* gravestone.cfg: Removed death notes.
 
 ### BUGS FIXED
 
