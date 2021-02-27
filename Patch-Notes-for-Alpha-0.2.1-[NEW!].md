@@ -10,6 +10,7 @@
 
 * Removed villages and woodland mansions from the worldgen thanks to a working mod I finally found!
 * You can now craft Inc Sac using a Water Bucket and Pulverized Coal.
+* Villagers now roam around the world freely! FREEDOM AT LAST!
 
 
 ### BUGS FIXED
