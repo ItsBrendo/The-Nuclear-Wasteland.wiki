@@ -1,26 +1,30 @@
 ### MODS ADDED
 
 * No Worldgen 5 You
+* Better Animals Plus
+* Better Ping Display
 
 ### MODS REMOVED
 
-* 
+* Few unused mods
 
 ### CHANGES MADE
 
-* Removed villages and woodland mansions from the worldgen thanks to a working mod I finally found!
-* You can now craft Inc Sac using a Water Bucket and Pulverized Coal.
-* Villagers now roam around the world freely! FREEDOM AT LAST!
+* Removed villages and woodland mansions.
+* You can now craft Inc Sac using a Water Bucket and Charcoal.
+* Zombie Villagers now roam the world and can be treated for trading like a normal villager.
+* The world is now scary-er. !!11
 
 
 ### BUGS FIXED
 
 * The Enderdragon and Chaos Dragon will no longer be un-killable after a few kills.
-* 
+* Various Bug Fixes..
 
 
 ### SERVER CHANGES
 
-* 
+* Launched SMP Season 1. Brought to you by BisectHosting! https://bisecthosting.com/brendo - Use code Brendo for 25% off!
+* SMP Details are in our discord: https://discord.gg/BMJNGrFp
 
 Thanks for playing the modpack! You can track future changes here: https://github.com/ItsBrendo/the-nuclear-wasteland/projects/1
