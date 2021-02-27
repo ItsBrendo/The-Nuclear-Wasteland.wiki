@@ -1,6 +1,8 @@
 ### MODS ADDED
 
 * No Worldgen 5 You
+* Water Strainers
+* Finite Water
 * Better Animals Plus
 * Better Ping Display
 * Various small mods to improve gameplay.
