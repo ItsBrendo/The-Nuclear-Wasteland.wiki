@@ -3,6 +3,7 @@
 * No Worldgen 5 You
 * Better Animals Plus
 * Better Ping Display
+* Various small mods to improve gameplay.
 
 ### MODS REMOVED
 
@@ -14,7 +15,7 @@
 * You can now craft Inc Sac using a Water Bucket and Charcoal.
 * Zombie Villagers now roam the world and can be treated for trading like a normal villager.
 * The world is now scary-er. !!11
-
+* Made the worldgen look more pleasing, More hills, More water, More yes.
 
 ### BUGS FIXED
 
