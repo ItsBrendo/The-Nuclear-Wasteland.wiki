@@ -32,6 +32,6 @@
 
 ### SERVER CHANGES
 
-* None. 
+* Added scripts folder with the correct scripts to reference the client. 
 
 Thanks for playing the modpack! You can track future changes here: https://github.com/ItsBrendo/the-nuclear-wasteland/projects/1
