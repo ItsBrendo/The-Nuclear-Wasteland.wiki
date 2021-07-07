@@ -20,6 +20,8 @@
 * Changed the generation a LOT. New sky color, fog color and certain blocks have been replaced within the world.
 * Added a MiniMap theme which suits the pack.
 * Added a Custom quest line for PyroTech to take you through the basics. Credits to Changwazzer in Discord for this.
+* Added new foods which help the fight against Radiation.
+* Nerfed the effects and speed of Radiation.
 * Too many more little changes to mention. But they're good!
 
 ### BUGS FIXED
