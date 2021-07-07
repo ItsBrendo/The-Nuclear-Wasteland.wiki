@@ -11,6 +11,7 @@
 
 ### MODS REMOVED
 
+* **Mob Sunscreen** - Causing too many issues with mob generation.
 * Quite a few useless / unused mods.
 
 ### CHANGES MADE
