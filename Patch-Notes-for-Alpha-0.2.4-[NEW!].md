@@ -18,6 +18,7 @@
 
 * Fixed a bug where mobs would spawn in weird lighting conditions.
 * Removing PyroTech fixed quite a few endgame bugs with certain Mekanisim tools and other items.
+* Fixed a bug that prevented tumbleweeds spawning. Now they actually spawn :)
 * Few other bugs have been squashed. Actually quite a lot. Can't remember them all.
 
 ### SERVER CHANGES
