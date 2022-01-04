@@ -12,6 +12,7 @@
 
 * **ADDED** 1 New biome! *Nuclear Darklands*.
 * Changed the way water is generated. It is no longer poison but now has a LOT of radiation and is a deep red color.
+* Enabled a few quest lines that were previously hidden as we now removed PyroTech. More quests are in the works and will be updating it again soon.
 
 ### BUGS FIXED
 
@@ -22,5 +23,7 @@
 ### SERVER CHANGES
 
 * Changed the server icon.
+
+## WE ARE LOOKING FOR CONTENT CREATORS TO HELP PROMOTE THE PACK. IF THIS INTERESTS YOU PLEASE CONTACT MYSELF VIA DISCORD ON BRENDO#0352.
 
 Thanks for playing the modpack! You can track future changes here: https://github.com/ItsBrendo/the-nuclear-wasteland/projects/1
