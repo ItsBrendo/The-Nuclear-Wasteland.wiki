@@ -1,1 +1,1 @@
-Need help? Join / follow our socials: https://discord.gg/9T5zYy2 - https://twitter.com/BrendoOnTwitch - https://www.twitch.tv/itsbrendo 
+Need help? Join / follow our socials: https://discord.gg/9T5zYy2 - https://twitter.com/BrendoTweets - https://www.youtube.com/c/brendoyt
