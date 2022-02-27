@@ -3,6 +3,7 @@
 ### MODS ADDED
 
 * **Buildcraft** - We've added a certain few buildcraft additions to the pack to harden the endgame.
+* **Sanity** - Makes you insane for eating the wrong foods, but makes you feel better when you do the right things! (Try some Pam's Brewcraft..)
 
 ### MODS REMOVED
 
